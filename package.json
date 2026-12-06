@@ -1,0 +1,21 @@
+{
+  "name": "custom-home-assistant-cards",
+  "version": "1.0.0",
+  "description": "Collection of reusable custom Home Assistant Lovelace cards, installable via HACS.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "check": "node scripts/check-syntax.mjs",
+    "lint": "eslint . --max-warnings 0",
+    "test": "node --test \"tests/**/*.test.mjs\"",
+    "build": "node scripts/build.mjs",
+    "validate": "npm run check && npm run lint && npm test"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "eslint": "^9.0.0",
+    "globals": "^15.0.0"
+  }
+}
